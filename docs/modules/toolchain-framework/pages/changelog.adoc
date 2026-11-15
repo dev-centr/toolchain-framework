@@ -2,6 +2,10 @@
 :navtitle: Changelog
 :description: Functional changes to Toolchain Framework (TCF).
 
+== 2026-11-15
+
+* The README contents list now sits under the header inside the expander.
+
 == 2026-08-18 -- CI pin and Antora component
 
 * GitHub Actions no longer sets `pnpm/action-setup` `version:` next to `package.json` `packageManager` (that combination failed every run).
