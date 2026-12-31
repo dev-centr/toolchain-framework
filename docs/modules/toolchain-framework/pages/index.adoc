@@ -1,6 +1,10 @@
 = Toolchain Framework
 :description: Schemas and validators for Toolchain Control Plane compliance.
+:page-aliases: home::tools/toolchain-framework.adoc
 
-The **Toolchain Framework (TCF)** defines schemas and validators that ecosystems implement to comply with the Toolchain Control Plane pattern.
+The **Toolchain Framework (TCF)** is the practice kit for Toolchain Control Plane compliance: schemas, example adapters, and validators. It is not the pattern — that stays in General Knowledge.
 
-See also xref:general-knowledge::explanation/infrastructure/toolchain-framework.adoc[Toolchain Framework (pattern)] and xref:general-knowledge::explanation/infrastructure/toolchain-control-plane.adoc[Toolchain Control Plane] in General Knowledge.
+Repository::
+https://github.com/dev-centr/toolchain-framework
+
+See also xref:general-knowledge::explanation/infrastructure/toolchain-framework.adoc[Toolchain Framework (pattern)], xref:general-knowledge::explanation/infrastructure/toolchain-management.adoc[Toolchain Management Pattern], and xref:general-knowledge::explanation/infrastructure/toolchain-control-plane.adoc[Toolchain Control Plane] in General Knowledge.
